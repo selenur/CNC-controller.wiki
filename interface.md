@@ -1,4 +1,6 @@
 #Интерфейс программы
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/selenur/repository/blob/master/img/interface.jpg|alt=octocat]]
+
+https://github.com/selenur/CNC-controller/blob/master/wiki/interface.jpg
 
