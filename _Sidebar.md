@@ -1,8 +1,8 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# Оглавление
+* [Описание][Home]
+* [Варианты контроллеров][varintControllers]
+* [поддерживаемые G-коды][G-kodes]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[Home]: https://github.com/myproject/wiki/Home
+[varintControllers]: https://github.com/selenur/CNC-controller/wiki/varintControllers
+[G-kodes]: https://github.com/selenur/CNC-controller/wiki/G-kodes
